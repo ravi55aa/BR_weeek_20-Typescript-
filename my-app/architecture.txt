@@ -1,0 +1,26 @@
+Frontend/
+├─ src/
+│  ├─ api/               # Axios calls / API services
+│  │   └─ userApi.ts
+│  ├─ components/        # Reusable UI components (Button, Input, Navbar, etc.)
+│  │   └─ FormInput.tsx
+│  ├─ pages/             # Page-level components (Login, Register, Dashboard)
+│  │   ├─ Login.tsx
+│  │   ├─ Register.tsx
+│  │   └─ Dashboard.tsx
+│  ├─ context/           # Context API (e.g., AuthContext, ThemeContext)
+│  │   └─ AuthContext.tsx
+│  ├─ hooks/             # Custom hooks (useAuth, useForm, etc.)
+│  │   └─ useAuth.ts
+│  ├─ layouts/           # Page layouts (e.g., AuthLayout, DashboardLayout)
+│  │   └─ MainLayout.tsx
+│  ├─ utils/             # Helper functions (validators, formatters, constants)
+│  │   └─ validators.ts
+│  ├─ styles/            # Global CSS/Tailwind configs
+│  │   └─ index.css
+│  ├─ App.tsx            # Main app component
+│  ├─ main.tsx           # Entry point
+│  └─ vite-env.d.ts
+├─ index.html
+├─ package.json
+├─ tsconfig.json

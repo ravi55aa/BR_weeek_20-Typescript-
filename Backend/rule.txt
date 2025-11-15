@@ -1,0 +1,26 @@
+Backend/
+├─ src/
+│  ├─ controllers/
+│  │   └─ StudentController.ts
+│  ├─ models/
+│  │   └─ Student.ts
+│  ├─ services/
+│  │   └─ StudentService.ts
+│  ├─ routes/
+│  │   └─ studentRoutes.ts
+│  ├─ server.ts
+│  └─ app.ts
+├─ tsconfig.json
+├─ package.json
+
+
+models =>data structure
+routes =>Link urls
+services => Bussiness logic
+controllers => Handle req/res
+
+server =>start server
+app =>init middlewares;
+
+
+using "npm i zod" for user registered value authentication;
