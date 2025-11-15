@@ -1,0 +1,9 @@
+logs
+*.log
+npm-debug.log*
+
+my-app/node_modules
+my-app/logs
+
+Backend/node_modules
+Backend/.env
